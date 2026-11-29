@@ -11,7 +11,7 @@ I am an all-around engineer operating across the entire technology stack—handl
 
 * 💼 **Enterprise & Financial Software:** Developing and modernizing commercial accounting, financial analysis, and portfolio optimization platforms (`bsclose`, `FIN.I.S.`, `Synergy Accounting`) using **.NET (C#, Blazor Server), Delphi/Object Pascal, and Node.js**.
 * 🌐 **Web, CRM & E-Commerce Platforms:** Full-stack development and administration of custom CRM systems (`Specisoft Sales CRM`), e-learning portals (`Academy`), and e-commerce solutions (`eShop`, `BusinessGrowth`).
-* ⚙️ **Languages, Compilers & AI Tooling:** Architect and creator of **[PBLang](https://github.com/PanosBiazis)** (a sovereign full-stack, systems, AI/Quantum & hardware language compiling `.sapp` natively to x86-64/ARM64 ELF, WASM, C99, Android APK, and microcontrollers) and developer of **Rust MCP servers** (`pb-mcp-server`).
+* ⚙️ **Languages, Compilers & AI Tooling:** Architect and creator of **[PBLang](https://github.com/PanosBiazis/pblang)** (a sovereign full-stack, systems, AI/Quantum & hardware language compiling `.sapp` natively to x86-64/ARM64 ELF, WASM, C99, Android APK, and microcontrollers) and developer of **Rust MCP servers** (`pb-mcp-server`).
 * 🖥️ **Systems, Databases & IT Operations:** Production SQL administration (**PostgreSQL, MySQL, MS SQL**), Linux systems (Linux Mint/Debian), server maintenance, LAN/WAN networking, and end-to-end corporate IT operations.
 * 📡 **Hardware, Electronics & Telecom (RF/RAN):** Hands-on experience in PC/server hardware diagnostics, electronic/RF circuits, microcontrollers (Arduino/ESP32, C/C++), 2G/3G/4G/5G Base Stations (BTS), and Microwave links (Huawei OptiX RTN).
 
