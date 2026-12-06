@@ -1,55 +1,71 @@
 <div align="center">
 
-# Hi there, I'm Panos Biazis 👋
+# Panos Biazis
 
 ### Software, Systems & DevSecOps Engineer
-**From bare-metal hardware, RF links, and compilers to hardened production infrastructure, AI pipelines, and enterprise financial SaaS.**
+*Compilers · Bare-Metal & OS Engineering · Full-Stack .NET / Blazor · Applied AI & Quantum R&D*
 
-![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor_Server-512BD4?style=flat-square&logo=blazor&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![PBLang](https://img.shields.io/badge/Creator_of-PBLang-0F172A?style=flat-square)
+[![PBLang](https://img.shields.io/badge/Creator-PBLang_v5.5.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
+[![.NET](https://img.shields.io/badge/.NET_%2F_Blazor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#core-stack)
+[![Linux](https://img.shields.io/badge/Linux_Systems-1E293B?style=for-the-badge&logo=linux&logoColor=FCC624)](#core-stack)
+[![AI & Quantum](https://img.shields.io/badge/AI_%26_Quantum-0D9488?style=for-the-badge)](#focus-areas)
+[![Security](https://img.shields.io/badge/Privacy_%26_DevSecOps-059669?style=for-the-badge)](#engineering-principles)
 
 </div>
 
 ---
 
-I am a full-spectrum engineer operating across the entire technology stack—software architecture, production infrastructure, security hardening, and physical hardware. Currently working as a **Software, Systems & IT Operations Engineer at Specisoft S.A.**, driving development, Linux/cloud infrastructure, and production releases across a multi-product financial software ecosystem, with prior field engineering experience in telecommunications (**Ergafon S.A.**).
+Full-spectrum software and systems engineer based in **Greece**, working across the entire computing stack—from **bare-metal firmware, UEFI bootloaders, and self-hosting compilers** to **enterprise FinTech SaaS platforms, hardened Linux infrastructure, and applied AI systems**.
+
+Currently building modern web, desktop, and cloud financial software (**Full-Stack .NET / Blazor & Delphi**) alongside Linux/DevSecOps operations, with earlier hands-on field engineering experience in telecommunications (RF / Base Stations / Microwave links) and embedded electronics.
 
 ---
 
-### ⚡ What I Build & Operate
+## Focus Areas
 
-- 💼 **Enterprise FinTech & SaaS Platforms** — Architecting and modernizing commercial accounting, financial analysis, business planning, and valuation suites (`BS Close`, `FINAN`, `BPLAN`, `VALUE`, `FIN.I.S.`, `Synergy`), migrating legacy **Delphi / Object Pascal** systems to **.NET 10 (C#, Blazor Server, EF Core), PostgreSQL, and Node.js**, with 15+ language localization and Greek GAAP (ELP) / ESEF compliance.
-- 🔐 **DevSecOps, Infrastructure & High Availability** — End-to-end ownership of hardened **Linux production environments** featuring multi-region standby failover, non-root containerized workloads, per-app network and database role isolation, internal TLS / HTTP/3, automated encrypted backups, and firewall administration.
-- 🤖 **Applied AI & Document Intelligence** — Designing and operating production **AI gateways** (Mistral, Ollama, Whisper), embedded SaaS AI assistants, and automated **OCR + LLM extraction pipelines** for structured regulatory financial statement parsing (Business Registry / GEMI).
-- 🌐 **E-Commerce, Payments & Identity (SSO)** — Full-stack engineering of unified account and **Single Sign-On (OpenIddict / OIDC)** architectures, multi-tenant subscription and licensing engines, partner commission workflows, payment gateway integrations, and government API integrations (**AADE / GEMI**).
-- ⚙️ **Compilers, OS & Systems R&D** — Creator of **[PBLang](https://github.com/PanosBiazis/pblang)**, a self-hosting, zero-dependency systems, AI/Quantum, and full-stack language compiling `.sapp` natively (AOT/JIT) to x86-64/ARM64 ELF, PE32+ (Windows), WebAssembly, Android, iOS, and microcontrollers.
-- 📡 **Hardware, Embedded & Telecom (RF/RAN)** — Hands-on background in server/workstation diagnostics, microcontrollers (**Arduino / ESP32, C/C++**), 2G/3G/4G/5G Base Stations (BTS), and Point-to-Point Microwave links (Huawei OptiX RTN).
-
----
-
-### 🛠️ Tech Stack & Engineering Domains
-
-| Domain | Technologies & Tools |
+| Domain | What I Build |
 | :--- | :--- |
-| **Languages** | C#, Delphi (Object Pascal), PBLang, Rust, Python, C, C++, Java, Kotlin, JavaScript / TypeScript, PHP, SQL |
-| **Frameworks & Web** | .NET 10, Blazor Server, MudBlazor, EF Core, OpenIddict (OIDC / SSO), Node.js, Android SDK, Qt / QML, HTML5 / CSS3 |
-| **Databases** | PostgreSQL, Microsoft SQL Server, MySQL / MariaDB, SQLite |
-| **DevSecOps & Infra** | Linux (Ubuntu Server / Debian / Mint), Docker (Non-Root / Hardened), Internal TLS & HTTP/3, pfSense, Tailscale, Windows Server, Git / PR Release Workflows, Bash |
-| **AI & Data Pipelines** | Self-Hosted LLM Gateways (Mistral, Ollama), Whisper ASR, OCR / Document Parsing, MCP Tooling |
-| **Hardware & Telecom** | Server & Workstation Hardware, L1/L2/L3 Networking, VLANs, RAN / BTS, Microwave Links, Arduino / ESP32 |
+| **Compilers & Languages** | Self-hosting native AOT/JIT compilers, static analyzers, bytecode VMs, cross-target codegen (`x86_64`, `ARM64`, `RISC-V`, `WASM`, mobile & bare-metal). |
+| **Operating Systems & Bare-Metal** | Minimal-TCB UEFI bootloaders (`Secure Boot` / MOK), direct-framebuffer compositors, bare-metal drivers, and ultra-low-RAM dual GUI/CLI systems. |
+| **Enterprise FinTech & Full-Stack** | Multi-tenant financial analysis, accounting, and business-planning platforms—modernizing legacy **Delphi** applications to **.NET / Blazor Server**, **PostgreSQL / SQL Server**, and **OIDC / SSO**. |
+| **Applied AI, MCP & Quantum R&D** | Document intelligence & OCR/LLM pipelines, Model Context Protocol (`MCP`) tooling, multimodal perception/weights tooling, and quantum circuit simulation (`Qiskit` / `Cirq` / `OpenQASM`). |
+| **DevSecOps & Hardened Linux** | Security-first Linux operations, non-root containerized workloads, zero-trust networking, automated backups, and supply-chain verification (`SHA-256` / SBOM / signed artifacts). |
+| **Embedded & Hardware** | Microcontroller prototyping (**Arduino / ESP32**), hardware diagnostics, and L1–L3 networking. |
 
 ---
 
-### 📌 Featured R&D & Commercial Projects
+## Featured Projects
 
-| Project | Scope & Highlights |
+| Project | Visibility | Highlights |
+| :--- | :---: | :--- |
+| **[PBLang](https://github.com/PanosBiazis/pblang)** | `Public` | Self-hosting, zero-dependency universal programming language (`.sapp`) targeting `8-bit` MCUs through `64-bit` Desktop/Server, Mobile, WebAssembly, AI/Quantum & bare-metal `Ring-0`. Includes a [1-page Cheat Sheet for Humans & LLMs](https://github.com/PanosBiazis/pblang/blob/main/CHEATSHEET.md). |
+| **[pb-mcp-server](https://github.com/PanosBiazis/pb-mcp-server-pblang-)** | `Public` | Pure-`PBLang` Model Context Protocol (`MCP`) server providing structured developer, multimodal perception, weights programming, and automation tools. |
+| **Entelechon OS** | `Private R&D` | Sovereign, scale-invariant operating system written 100% in pure `PBLang` featuring dual Desktop-GUI & Ultra-Low-RAM CLI-Only modes, UEFI MorphBoot, and a `3.93 MiB` Zero-Linux bare-metal tier. |
+| **[Spotit Project](https://github.com/PanosBiazis/spotit-project)** | `Public` | Native Android application built with **Kotlin** and Coroutines. |
+
+---
+
+## Core Stack
+
+| Category | Technologies |
 | :--- | :--- |
-| 🚀 **[PBLang](https://github.com/PanosBiazis/pblang)** | Self-hosting systems, AI/Quantum & full-stack programming language ecosystem — native AOT/JIT compiler, zero-dependency runtime, CAS/prover, and standard libraries. |
-| 🤖 **pb-mcp-server** *(Private)* | Model Context Protocol (MCP) server and AI automation tooling built in pure **PBLang**. |
-| 🖥️ **Entelechon OS** *(Private)* | Bare-metal / UEFI operating system R&D in pure **PBLang** (dual GUI/CLI editions, isolated storage & remote tooling). |
-| 📊 **Specisoft Web Platform & FIN.I.S.** *(Specisoft S.A.)* | Multi-tenant financial SaaS suite covering automated balance sheet closing, financial analysis, business planning, valuation, portfolio optimization (Markowitz / Neural Networks), and automated regulatory document extraction. |
-| 📱 **[Spotit Project](https://github.com/PanosBiazis/spotit-project)** | Native Android application built with **Kotlin** and Coroutines. |
+| **Languages** | `PBLang` · `C#` · `Delphi (Object Pascal)` · `C` / `C++` · `Python` · `Kotlin` · `TypeScript` / `JS` · `SQL` · `Rust` |
+| **Platforms & Web** | `.NET` · `Blazor Server` · `EF Core` · `OpenIddict (OIDC)` · `Node.js` · `Android SDK` · `WebAssembly` |
+| **Data & Infra** | `PostgreSQL` · `SQL Server` · `SQLite` · `Linux` · `Docker` · `Kubernetes (GKE)` · `Prometheus` · `Git` |
+| **AI, Science & HW** | `MCP` · `LLM / OCR Pipelines` · `Qiskit` / `Cirq` · `UEFI / QEMU` · `Arduino` / `ESP32` · `Networking` |
+
+---
+
+## Engineering Principles
+
+- **Privacy & Security by Design** — Zero unnecessary telemetry, fail-closed validation, least privilege, and verifiable supply chains.
+- **Systems-First Performance** — Respect CPU, RAM, and battery across both modern workstations and constrained hardware.
+- **Clarity Over Bloat** — Generalize cleanly, verify on real targets, and keep documentation sharp and honest.
+
+---
+
+<div align="center">
+
+*Always building, measuring, and learning.*
+
+</div>
