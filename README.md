@@ -39,7 +39,7 @@ Currently building modern web, desktop, and cloud financial software (**Full-Sta
 | Project | Visibility | Highlights |
 | :--- | :---: | :--- |
 | **[PBLang](https://github.com/PanosBiazis/pblang)** | `Public` | Self-hosting, zero-dependency universal programming language (`.sapp`) targeting `8-bit` MCUs through `64-bit` Desktop/Server, Mobile, WebAssembly, AI/Quantum & bare-metal `Ring-0`. Includes a [1-page Cheat Sheet for Humans & LLMs](https://github.com/PanosBiazis/pblang/blob/main/CHEATSHEET.md). |
-| **[pb-mcp-server](https://github.com/PanosBiazis/pb-mcp-server-pblang-)** | `Public` | Pure-`PBLang` Model Context Protocol (`MCP`) server providing structured developer, multimodal perception, weights programming, and automation tools. |
+| **[pb-mcp-server](https://github.com/PanosBiazis/pb-mcp-server)** | `Public` | Open-source **Rust** reference Model Context Protocol (`MCP`) server implementation *(active pure-`PBLang` `v0.7.0` successor with multimodal perception & weights tooling is maintained privately)*. |
 | **Entelechon OS** | `Private R&D` | Sovereign, scale-invariant operating system written 100% in pure `PBLang` featuring dual Desktop-GUI & Ultra-Low-RAM CLI-Only modes, UEFI MorphBoot, and a `3.93 MiB` Zero-Linux bare-metal tier. |
 | **[Spotit Project](https://github.com/PanosBiazis/spotit-project)** | `Public` | Native Android application built with **Kotlin** and Coroutines. |
 
