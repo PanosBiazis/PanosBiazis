@@ -7,7 +7,7 @@
 
 [![PBLang](https://img.shields.io/badge/Creator-PBLang_v5.5.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
 [![.NET](https://img.shields.io/badge/.NET_%2F_Blazor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#core-stack)
-[![Linux](https://img.shields.io/badge/Linux_Systems-1E293B?style=for-the-badge&logo=linux&logoColor=FCC624)](#core-stack)
+[![Multi-OS Systems](https://img.shields.io/badge/Linux_%7C_Windows_%7C_Bare--Metal-1E293B?style=for-the-badge)](#core-stack)
 [![AI & Quantum](https://img.shields.io/badge/AI_%26_Quantum-0D9488?style=for-the-badge)](#focus-areas)
 [![Security](https://img.shields.io/badge/Privacy_%26_DevSecOps-059669?style=for-the-badge)](#engineering-principles)
 
@@ -15,9 +15,9 @@
 
 ---
 
-Full-spectrum software and systems engineer based in **Greece**, working across the entire computing stack—from **bare-metal firmware, UEFI bootloaders, and self-hosting compilers** to **enterprise FinTech SaaS platforms, hardened Linux infrastructure, and original AI architectures & runtimes**.
+Full-spectrum software and systems engineer based in **Greece**, working across the entire computing stack—from **bare-metal firmware, UEFI bootloaders, and self-hosting compilers** to **enterprise FinTech SaaS platforms, multi-OS infrastructure (Linux, Windows, embedded & virtualized systems), and original AI architectures & runtimes**.
 
-Currently building modern web, desktop, and cloud financial software (**Full-Stack .NET / Blazor & Delphi**) alongside Linux/DevSecOps operations, with earlier hands-on field engineering experience in telecommunications (RF / Base Stations / Microwave links) and embedded electronics.
+Currently building modern web, desktop, and cloud financial software (**Full-Stack .NET / Blazor & Delphi**) alongside **multi-OS (Linux, Windows Server/Desktop) & DevSecOps operations**, with earlier hands-on field engineering experience in telecommunications (RF / Base Stations / Microwave links) and embedded electronics.
 
 ---
 
@@ -29,7 +29,7 @@ Currently building modern web, desktop, and cloud financial software (**Full-Sta
 | **Operating Systems & Bare-Metal** | Minimal-TCB UEFI bootloaders (`Secure Boot` / MOK), direct-framebuffer compositors, bare-metal drivers, and ultra-low-RAM dual GUI/CLI systems. |
 | **Enterprise FinTech & Full-Stack** | Multi-tenant financial analysis, accounting, and business-planning platforms—modernizing legacy **Delphi** applications to **.NET / Blazor Server**, **PostgreSQL / SQL Server**, and **OIDC / SSO**. |
 | **AI Architecture, MCP & Quantum R&D** | Designing custom neural/AI engines from scratch, deterministic weights programming & multimodal perception engines, Model Context Protocol (`MCP`) servers, document intelligence pipelines, and quantum circuit simulation (`Qiskit` / `Cirq` / `OpenQASM`). |
-| **DevSecOps & Hardened Linux** | Security-first Linux operations, non-root containerized workloads, zero-trust networking, automated backups, and supply-chain verification (`SHA-256` / SBOM / signed artifacts). |
+| **DevSecOps & Multi-OS Systems** | Security-first **Linux**, **Windows Server/Desktop**, and heterogeneous systems operations—non-root containers, virtualization/hypervisors, zero-trust networking, automated backups, and supply-chain verification (`SHA-256` / SBOM / signed artifacts). |
 | **Embedded & Hardware** | Microcontroller prototyping (**Arduino / ESP32**), hardware diagnostics, and L1–L3 networking. |
 
 ---
@@ -51,7 +51,7 @@ Currently building modern web, desktop, and cloud financial software (**Full-Sta
 | :--- | :--- |
 | **Languages** | `PBLang` · `C#` · `Delphi (Object Pascal)` · `C` / `C++` · `Python` · `Kotlin` · `TypeScript` / `JS` · `SQL` · `Rust` |
 | **Platforms & Web** | `.NET` · `Blazor Server` · `EF Core` · `OpenIddict (OIDC)` · `Node.js` · `Android SDK` · `WebAssembly` |
-| **Data & Infra** | `PostgreSQL` · `SQL Server` · `SQLite` · `Linux` · `Docker` · `Kubernetes (GKE)` · `Prometheus` · `Git` |
+| **Systems & Infra** | `Linux` · `Windows Server / Desktop` · `QEMU / Virtualization` · `Docker` · `Kubernetes (GKE)` · `PostgreSQL` · `SQL Server` · `SQLite` · `Prometheus` · `Git` |
 | **AI, Science & HW** | `MCP` · `LLM / OCR Pipelines` · `Qiskit` / `Cirq` · `UEFI / QEMU` · `Arduino` / `ESP32` · `Networking` |
 
 ---
