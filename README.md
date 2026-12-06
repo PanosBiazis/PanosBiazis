@@ -3,7 +3,7 @@
 # Panos Biazis
 
 ### Software, Systems & DevSecOps Engineer
-*Compilers · Bare-Metal & OS Engineering · Full-Stack .NET / Blazor · Applied AI & Quantum R&D*
+*Compilers · Bare-Metal & OS Engineering · Full-Stack .NET / Blazor · AI Architecture & Quantum R&D*
 
 [![PBLang](https://img.shields.io/badge/Creator-PBLang_v5.5.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
 [![.NET](https://img.shields.io/badge/.NET_%2F_Blazor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#core-stack)
@@ -15,7 +15,7 @@
 
 ---
 
-Full-spectrum software and systems engineer based in **Greece**, working across the entire computing stack—from **bare-metal firmware, UEFI bootloaders, and self-hosting compilers** to **enterprise FinTech SaaS platforms, hardened Linux infrastructure, and applied AI systems**.
+Full-spectrum software and systems engineer based in **Greece**, working across the entire computing stack—from **bare-metal firmware, UEFI bootloaders, and self-hosting compilers** to **enterprise FinTech SaaS platforms, hardened Linux infrastructure, and original AI architectures & runtimes**.
 
 Currently building modern web, desktop, and cloud financial software (**Full-Stack .NET / Blazor & Delphi**) alongside Linux/DevSecOps operations, with earlier hands-on field engineering experience in telecommunications (RF / Base Stations / Microwave links) and embedded electronics.
 
@@ -28,7 +28,7 @@ Currently building modern web, desktop, and cloud financial software (**Full-Sta
 | **Compilers & Languages** | Self-hosting native AOT/JIT compilers, static analyzers, bytecode VMs, cross-target codegen (`x86_64`, `ARM64`, `RISC-V`, `WASM`, mobile & bare-metal). |
 | **Operating Systems & Bare-Metal** | Minimal-TCB UEFI bootloaders (`Secure Boot` / MOK), direct-framebuffer compositors, bare-metal drivers, and ultra-low-RAM dual GUI/CLI systems. |
 | **Enterprise FinTech & Full-Stack** | Multi-tenant financial analysis, accounting, and business-planning platforms—modernizing legacy **Delphi** applications to **.NET / Blazor Server**, **PostgreSQL / SQL Server**, and **OIDC / SSO**. |
-| **Applied AI, MCP & Quantum R&D** | Document intelligence & OCR/LLM pipelines, Model Context Protocol (`MCP`) tooling, multimodal perception/weights tooling, and quantum circuit simulation (`Qiskit` / `Cirq` / `OpenQASM`). |
+| **AI Architecture, MCP & Quantum R&D** | Designing custom neural/AI engines from scratch, deterministic weights programming & multimodal perception engines, Model Context Protocol (`MCP`) servers, document intelligence pipelines, and quantum circuit simulation (`Qiskit` / `Cirq` / `OpenQASM`). |
 | **DevSecOps & Hardened Linux** | Security-first Linux operations, non-root containerized workloads, zero-trust networking, automated backups, and supply-chain verification (`SHA-256` / SBOM / signed artifacts). |
 | **Embedded & Hardware** | Microcontroller prototyping (**Arduino / ESP32**), hardware diagnostics, and L1–L3 networking. |
 
