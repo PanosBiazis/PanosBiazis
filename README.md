@@ -5,7 +5,7 @@
 ### Software, Systems & DevSecOps Engineer
 *Compilers · Bare-Metal & OS Engineering · Full-Stack .NET / Blazor · AI Architecture & Quantum R&D*
 
-[![PBLang](https://img.shields.io/badge/Creator-PBLang_v5.5.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
+[![PBLang](https://img.shields.io/badge/Creator-PBLang_v5.6.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
 [![.NET](https://img.shields.io/badge/.NET_%2F_Blazor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#core-stack)
 [![Multi-OS Systems](https://img.shields.io/badge/Linux_%7C_Windows_%7C_Bare--Metal-1E293B?style=for-the-badge)](#core-stack)
 [![AI & Quantum](https://img.shields.io/badge/AI_%26_Quantum-0D9488?style=for-the-badge)](#focus-areas)
@@ -39,7 +39,7 @@ Currently building modern web, desktop, and cloud financial software (**Full-Sta
 | Project | Visibility | Highlights |
 | :--- | :---: | :--- |
 | **[PBLang](https://github.com/PanosBiazis/pblang)** | `Public` | Self-hosting, zero-dependency universal programming language (`.sapp`) targeting `8-bit` MCUs through `64-bit` Desktop/Server, Mobile, WebAssembly, AI/Quantum & bare-metal `Ring-0`. Includes a [1-page Cheat Sheet for Humans & LLMs](https://github.com/PanosBiazis/pblang/blob/main/CHEATSHEET.md). |
-| **[pb-mcp-server](https://github.com/PanosBiazis/pb-mcp-server)** | `Public` | Open-source **Rust** reference Model Context Protocol (`MCP`) server implementation *(active pure-`PBLang` `v0.7.0` successor with multimodal perception & weights tooling is maintained privately)*. |
+| **[pb-mcp-server](https://github.com/PanosBiazis/pb-mcp-server)** | `Public` | Open-source **Rust** reference Model Context Protocol (`MCP`) server implementation *(active pure-`PBLang` `v0.8.0` successor with multimodal perception & weights tooling is maintained privately)*. |
 | **Entelechon OS** | `Private R&D` | Sovereign, scale-invariant operating system written 100% in pure `PBLang` featuring dual Desktop-GUI & Ultra-Low-RAM CLI-Only modes, UEFI MorphBoot, and a `3.93 MiB` Zero-Linux bare-metal tier. |
 | **[Spotit Project](https://github.com/PanosBiazis/spotit-project)** | `Public` | Native Android application built with **Kotlin** and Coroutines. |
 
