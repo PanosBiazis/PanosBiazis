@@ -5,7 +5,7 @@
 ### Software, Systems & DevSecOps Engineer
 *Compilers · Bare-Metal & OS Engineering · Full-Stack .NET / Blazor · AI Architecture & Quantum R&D*
 
-[![PBLang](https://img.shields.io/badge/Creator-PBLang_v6.0.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
+[![PBLang](https://img.shields.io/badge/Creator-PBLang_v6.5.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
 [![.NET](https://img.shields.io/badge/.NET_%2F_Blazor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#core-stack)
 [![Multi-OS Systems](https://img.shields.io/badge/Linux_%7C_Windows_%7C_Bare--Metal-1E293B?style=for-the-badge)](#core-stack)
 [![AI & Quantum](https://img.shields.io/badge/AI_%26_Quantum-0D9488?style=for-the-badge)](#focus-areas)
