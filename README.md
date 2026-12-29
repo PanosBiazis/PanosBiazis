@@ -6,6 +6,7 @@
 *Compilers · Bare-Metal & OS Engineering · Full-Stack .NET / Blazor · AI Architecture & Quantum R&D*
 
 [![PBLang](https://img.shields.io/badge/Creator-PBLang_v6.8.0-0A84FF?style=for-the-badge)](https://github.com/PanosBiazis/pblang)
+[![PBMCP](https://img.shields.io/badge/Creator-PBMCP_v1.0.0-10B981?style=for-the-badge)](https://github.com/PanosBiazis/pbmcp)
 [![.NET](https://img.shields.io/badge/.NET_%2F_Blazor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#core-stack)
 [![Multi-OS Systems](https://img.shields.io/badge/Linux_%7C_Windows_%7C_Bare--Metal-1E293B?style=for-the-badge)](#core-stack)
 [![AI & Quantum](https://img.shields.io/badge/AI_%26_Quantum-0D9488?style=for-the-badge)](#focus-areas)
@@ -39,8 +40,9 @@ Currently building modern web, desktop, and cloud financial software (**Full-Sta
 | Project | Visibility | Highlights |
 | :--- | :---: | :--- |
 | **[PBLang](https://github.com/PanosBiazis/pblang)** | `Public` | Self-hosting, zero-dependency universal programming language (`.sapp`) targeting `8-bit` MCUs through `64-bit` Desktop/Server, Mobile, WebAssembly, AI/Quantum & bare-metal `Ring-0`. Includes a [1-page Cheat Sheet for Humans & LLMs](https://github.com/PanosBiazis/pblang/blob/main/CHEATSHEET.md). |
-| **[pb-mcp-server](https://github.com/PanosBiazis/pb-mcp-server)** | `Public` | Open-source **Rust** reference Model Context Protocol (`MCP`) server implementation *(active **`Public`** pure-`PBLang` **[pbmcp](https://github.com/PanosBiazis/pbmcp) `v1.0.0`** successor with `1,033` live MCP tools (`1,185` handlers, `275` offline sealed), full MCP `2025-06-18` (tools/resources/prompts/SSE), `10`-language Zero-JS Web Dashboard, UI Vision QA & unified compiler pipeline)*. |
-| **Entelechon OS** | `Private R&D` | Sovereign, scale-invariant operating system written 100% in pure `PBLang` featuring dual Desktop-GUI & Ultra-Low-RAM CLI-Only modes, UEFI MorphBoot, and a `3.93 MiB` Zero-Linux bare-metal tier. |
+| **[PBMCP](https://github.com/PanosBiazis/pbmcp)** | `Public` | **`v1.0.0` Universal Edition** — Zero-dependency **MCP `2025-06-18`** server written `100%` in Pure `PBLang`: `1,033` live MCP tools (`1,185` handlers, `275` offline sealed), full `tools/resources/prompts/SSE`, `10`-language Zero-JS WCAG 2.1 AAA Web Dashboard (`Grade A+`), `26` self-contained `64/32/16/8-bit` bundles, live **Windows Server 2025 `NtCreateFile` DirFS (`11/11`)** & isolated **KVM Linux VM (`114/114`)** verified. |
+| **[pb-mcp-server](https://github.com/PanosBiazis/pb-mcp-server)** | `Public (Archived)` | Legacy **Rust** reference Model Context Protocol (`MCP`) server implementation (`v0.18.0`, Oct 2026) — superseded by **[PBMCP](https://github.com/PanosBiazis/pbmcp)**. |
+| **Entelechon OS** | `Private R&D` | Sovereign, scale-invariant operating system written `100%` in pure `PBLang` featuring dual Desktop-GUI & Ultra-Low-RAM CLI-Only modes, UEFI MorphBoot, and a `3.93 MiB` Zero-Linux bare-metal tier. |
 | **[Spotit Project](https://github.com/PanosBiazis/spotit-project)** | `Public` | Native Android application built with **Kotlin** and Coroutines. |
 
 ---
